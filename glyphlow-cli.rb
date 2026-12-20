@@ -1,9 +1,9 @@
 class GlyphlowCli < Formula
   desc "Command-line client for the Glyphlow server"
   homepage "https://github.com/blindFS/Glyphlow"
-  url "https://github.com/blindFS/Glyphlow/releases/download/v0.5.6/glyphlow-cli.tar.gz"
-  sha256 "c39efcf9585160131a17c6445e388439f6e6b2e1a005b505ba9284cb40420c0d"
-  version "0.5.6"
+  url "https://github.com/blindFS/Glyphlow/releases/download/v0.6.0/glyphlow-cli.tar.gz"
+  sha256 "32c8d8529ff3b7358f77e365167fad48377e437fba6b0b52f461ce62e2176652"
+  version "0.6.0"
   license "MIT"
 
   def install

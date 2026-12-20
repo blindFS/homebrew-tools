@@ -1,9 +1,9 @@
 class Glyphlow < Formula
   desc "Feature-rich manipulation of UI elements on macOS with minimal key strokes."
   homepage "https://github.com/blindfs/glyphlow"
-  url "https://github.com/blindFS/Glyphlow/releases/download/v0.5.6/glyphlow.tar.gz"
-  sha256 "49772db2d98c6b823f53d855a3b036f7bc8cef9fcd547b8235bea01470b92df1"
-  version "0.5.6"
+  url "https://github.com/blindFS/Glyphlow/releases/download/v0.6.0/glyphlow.tar.gz"
+  sha256 "7a78a933a11a14f215a1707d6182ea8a9add0e9be2349a96b931258a72af6fa6"
+  version "0.6.0"
   license "MIT"
 
   def install
